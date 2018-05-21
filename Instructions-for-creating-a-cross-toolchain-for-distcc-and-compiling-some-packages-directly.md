@@ -33,22 +33,22 @@ Now create or add to an existing /etc/portage/bashrc file:
 	if [ "${EBUILD_PHASE}" == "postinst" ]; then
 
         	GCC_VER=$(<tuple>-gcc --version|grep Funtoo|cut -d- -f5|cut -d " " -f3|cut -d ")" -f1)
-							rm /usr/<tuple>/etc/localtime 2>&1 >/dev/null
-							ln -s /usr/share/zoneinfo/PST8PDT /usr/<tuple>/etc/localtime
-							rm /usr/<tuple>/lib/libstdc*
-							ln -s /usr/lib/gcc/<tuple>/$GCC_VER/libstdc* /usr/<tuple>/lib/
-							STRING='SEARCH_DIRS_MASK="/usr/<tuple> '
-							for DIR in /usr/lib/gcc/<tuple>/*; do
-								STRING+="$DIR "
-							done
-							for DIR in /usr/lib64/gcc/<tuple>/*; do
-								STRING+="$DIR "
-							done
-							STRING=${STRING%?}
-							STRING+='"' 
-							echo $STRING>/etc/revdep-rebuild/05<tuple>
-					fi
-			;;
+		rm /usr/<tuple>/etc/localtime 2>&1 >/dev/null
+		ln -s /usr/share/zoneinfo/PST8PDT /usr/<tuple>/etc/localtime
+		rm /usr/<tuple>/lib/libstdc*
+		ln -s /usr/lib/gcc/<tuple>/$GCC_VER/libstdc* /usr/<tuple>/lib/
+		STRING='SEARCH_DIRS_MASK="/usr/<tuple> '
+		for DIR in /usr/lib/gcc/<tuple>/*; do
+			STRING+="$DIR "
+		done
+		for DIR in /usr/lib64/gcc/<tuple>/*; do
+			STRING+="$DIR "
+		done
+		STRING=${STRING%?}
+		STRING+='"' 
+		echo $STRING>/etc/revdep-rebuild/05<tuple>
+	fi
+	;;
 esac`
 
 Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE.
