@@ -56,7 +56,6 @@ Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE.
 That's it, now you're ready to create your toolchain with crossdev.
 
 Two final notes.  It is no longer necessary to patch binutils-config, it's been fixed upstream.  And although I 
-
 haven't tried lately, the latest crossdev that works for me in Funtoo is 20151026-r1.  You can find it here:
 
 https://gitweb.gentoo.org/repo/gentoo.git/tree/sys-devel/crossdev/crossdev-20151026-r1.ebuild?id=8e8c1029dcdbc71acd8a50b5c43ed22ad6b92411
