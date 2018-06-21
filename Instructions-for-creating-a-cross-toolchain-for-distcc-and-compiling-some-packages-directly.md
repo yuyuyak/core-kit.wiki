@@ -34,7 +34,7 @@ Now create or add to an existing /etc/portage/bashrc file:
 
         	GCC_VER=$(<tuple>-gcc --version|grep Funtoo|cut -d- -f5|cut -d " " -f3|cut -d ")" -f1)
 		rm /usr/<tuple>/etc/localtime 2>&1 >/dev/null
-		ln -s /usr/share/zoneinfo/PST8PDT /usr/<tuple>/etc/localtime
+		ln -s /usr/share/zoneinfo/YOUR_LOCAL_TIMEZONE /usr/<tuple>/etc/localtime
 		rm /usr/<tuple>/lib/libstdc*
 		ln -s /usr/lib/gcc/<tuple>/$GCC_VER/libstdc* /usr/<tuple>/lib/
 		STRING='SEARCH_DIRS_MASK="/usr/<tuple> '
@@ -51,7 +51,7 @@ Now create or add to an existing /etc/portage/bashrc file:
 	;;
 esac`
 
-Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE.  And be sure to add the fpu use flag for your device in /etc/portage/package.use/TUPLE.use.  Note that crossdev itself creates a TUPLE file there, name yours TUPLE.use and there is no conflict.
+Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE, YOUR_TIME_ZONE appropriately.  And be sure to add the fpu use flag for your device in /etc/portage/package.use/TUPLE.use.  Note that crossdev itself creates a TUPLE file there, name yours TUPLE.use and there is no conflict.
 
 That's it, now you're ready to create your toolchain with crossdev.
 
