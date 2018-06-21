@@ -1,6 +1,6 @@
 The gcc ebuilds contained here are the missing link to successful cross toolchains in Funtoo.  They are modified from the official tree and work equally well as native or cross gcc ebuilds.  They have additional use flags that only apply when used in cross toolchains, they are ignored for native toolchains.
 
-The 1st step is to install the gcc ebuild of interest in your local portage tree, there are many guides detailing the steps to create a local portage tree.
+The 1st step is to install the gcc ebuild of interest in your local portage tree, there are many guides detailing the [steps to create a local portage tree.](https://www.funtoo.org/Local_Overlay)
 
 Next run crossdev --init-target -t YOUR_TUPLE to create the config files and overlay in your local portage tree.
 
