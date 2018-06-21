@@ -51,7 +51,7 @@ Now create or add to an existing /etc/portage/bashrc file:
 	;;
 esac`
 
-Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE.  And be sure to add the fpu use flag for your device in /etc/portage/package.use.
+Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE.  And be sure to add the fpu use flag for your device in /etc/portage/package.use/<tuple>.use.  Note that crossdev itself creates a <tuple> file there, name yours <tuple>.use and there is no conflict.
 
 That's it, now you're ready to create your toolchain with crossdev.
 
