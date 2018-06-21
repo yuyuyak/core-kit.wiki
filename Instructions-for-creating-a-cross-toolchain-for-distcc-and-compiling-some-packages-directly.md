@@ -22,7 +22,7 @@ lrwxrwxrwx 1 root root 57 Aug 14  2017 linux-headers -> /var/git/meta-repo/kits/
 
 Simply remove the gcc link and replace it like this:
 
-`lrwxrwxrwx 1 root root 32 Aug 14  2017 gcc -> /usr/local/portage/sys-devel/gcc`
+`lrwxrwxrwx 1 root root 32 Aug 14  2017 gcc -> /var/git/<your_repo_name>/sys-devel/gcc`
 
 Now create or add to an existing /etc/portage/bashrc file:
 
