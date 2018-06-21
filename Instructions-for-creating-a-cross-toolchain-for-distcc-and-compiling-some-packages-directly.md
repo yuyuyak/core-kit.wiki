@@ -26,7 +26,7 @@ Simply remove the gcc link and replace it like this:
 
 Now create or add to an existing /etc/portage/bashrc file:
 
-`case ${CATEGORY}/${PN} in
+` case ${CATEGORY}/${PN} in
 
     cross-<tuple>/gcc)
 
@@ -49,7 +49,7 @@ Now create or add to an existing /etc/portage/bashrc file:
 		echo $STRING>/etc/revdep-rebuild/05<tuple>
 	fi
 	;;
-esac`
+esac `
 
 Of course, don't forget to change all instance of TUPLE to YOUR_TUPLE, YOUR_TIME_ZONE appropriately.  And be sure to add the fpu use flag for your device in /etc/portage/package.use/TUPLE.use.  Note that crossdev itself creates a TUPLE file there, name yours TUPLE.use and there is no conflict.
 
