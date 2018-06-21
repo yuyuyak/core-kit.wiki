@@ -1,4 +1,4 @@
-The gcc ebuilds contained [here](https://github.com/yuyuyak/core-kit/tree/1.0-prime/sys-devel/gcc) are the missing link to successful cross toolchains in Funtoo.  They are modified from the official tree and work equally well as native or cross gcc ebuilds.  They have additional use flags that only apply when used in cross toolchains, they are ignored for native toolchains.
+The gcc ebuilds contained [here](https://github.com/yuyuyak/core-kit/tree/1.0-prime/sys-devel/gcc) (see also notes at bottom of that page) are the missing link to successful cross toolchains in Funtoo.  They are modified from the official tree and work equally well as native or cross gcc ebuilds.  They have additional use flags that only apply when used in cross toolchains, they are ignored for native toolchains.
 
 The 1st step is to install the gcc ebuild of interest in your local portage tree, there are many guides detailing the [steps to create a local portage tree.](https://www.funtoo.org/Local_Overlay)
 
